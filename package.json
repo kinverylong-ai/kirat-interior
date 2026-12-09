@@ -1,0 +1,21 @@
+{
+  "name": "kirat-interior",
+  "version": "1.0.0",
+  "description": "Kirat Interior Vercel Serverless Project",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "build": "echo 'No build step required'",
+    "dev": "vercel dev",
+    "index": "node request-indexing.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "googleapis": "^173.0.0",
+    "mongoose": "^9.6.2",
+    "multer": "^2.1.1"
+  }
+}
